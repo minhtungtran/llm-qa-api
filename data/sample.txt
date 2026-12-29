@@ -1,0 +1,8 @@
+Lãi suất tiền gửi tiết kiệm kỳ hạn 12 tháng tại các ngân hàng lớn dao động từ 4.5% đến 5.5% mỗi năm.
+Chứng khoán là loại tài sản tài chính đại diện cho quyền sở hữu một phần trong một công ty.
+Quỹ ETF là quỹ đầu tư mô phỏng theo chỉ số, được giao dịch trên sàn chứng khoán giống như cổ phiếu.
+RAG (Retrieval-Augmented Generation) là kỹ thuật kết hợp tìm kiếm thông tin với mô hình ngôn ngữ lớn để trả lời câu hỏi chính xác hơn.
+VNPAY là công ty cung cấp giải pháp thanh toán điện tử hàng đầu Việt Nam, hỗ trợ QR Pay, ví điện tử và cổng thanh toán.
+Trái phiếu là công cụ nợ do chính phủ hoặc doanh nghiệp phát hành để huy động vốn, cam kết trả lãi định kỳ và hoàn trả gốc khi đáo hạn.
+Blockchain là công nghệ sổ cái phân tán, ghi lại các giao dịch một cách minh bạch và không thể thay đổi.
+Fintech là lĩnh vực ứng dụng công nghệ vào dịch vụ tài chính, bao gồm thanh toán điện tử, cho vay trực tuyến và quản lý tài sản.
