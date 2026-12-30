@@ -48,10 +48,8 @@ def ask_question(req: QuestionRequest):
 
     results = search(req.question, top_k=req.top_k)
 
-    if results:
-        answer = f"Dựa trên tài liệu, thông tin liên quan nhất: {results[0]['text']}"
-    else:
-        answer = "Không tìm thấy thông tin liên quan."
+    from src.llm import generate_answer
+    answer = generate_answer(req.question, results)
 
     latency = (time.time() - start) * 1000
 
