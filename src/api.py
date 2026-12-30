@@ -12,6 +12,7 @@ from pydantic import BaseModel
 from src.retriever import search
 from src.scheduler import start_scheduler
 from src.logger import log_request, get_stats
+from src.db import log_to_db, get_stats_from_db
 import time
 
 # Khởi tạo FastAPI app
@@ -54,7 +55,7 @@ def ask_question(req: QuestionRequest):
     latency = (time.time() - start) * 1000
 
     log_request(req.question, results, latency)
-
+    log_to_db(req.question, results, latency)
     return AnswerResponse(
         question=req.question,
         contexts=results,
@@ -65,4 +66,4 @@ def ask_question(req: QuestionRequest):
 
 @app.get("/stats")
 def get_monitoring_stats():
-    return get_stats()
+    return get_stats_from_db()
