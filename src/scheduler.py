@@ -13,11 +13,14 @@ from datetime import datetime
 
 
 def scheduled_ingest():
-    """Job chạy định kỳ: re-ingest tài liệu mới"""
-    print(f"\n[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] Bắt đầu ingest...")
+    """Job chạy định kỳ: crawl tin mới rồi re-ingest"""
+    timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
+    print(f"\n[{timestamp}] Bắt đầu crawl + ingest...")
     try:
+        from src.crawler import crawl_all
+        crawl_all()
         ingest_documents()
-        print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] Ingest thành công!")
+        print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] Crawl + ingest thành công!")
     except Exception as e:
         print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] Lỗi: {e}")
 
