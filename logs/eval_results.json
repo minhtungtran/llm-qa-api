@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-30T16:44:45.077872",
+  "hit_rate": 1.0,
+  "mrr": 0.7,
+  "avg_score": 0.5142,
+  "details": [
+    {
+      "question": "Lãi suất tiết kiệm là bao nhiêu?",
+      "hit": true,
+      "mrr": 1.0,
+      "top_score": 0.6474
+    },
+    {
+      "question": "Chứng khoán hôm nay thế nào?",
+      "hit": true,
+      "mrr": 1.0,
+      "top_score": 0.6739
+    },
+    {
+      "question": "VNPAY là gì?",
+      "hit": true,
+      "mrr": 0.5,
+      "top_score": 0.38
+    },
+    {
+      "question": "Blockchain hoạt động như thế nào?",
+      "hit": true,
+      "mrr": 0.5,
+      "top_score": 0.5859
+    },
+    {
+      "question": "ETF là gì?",
+      "hit": true,
+      "mrr": 0.5,
+      "top_score": 0.2837
+    }
+  ]
+}
